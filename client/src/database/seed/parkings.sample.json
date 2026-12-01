@@ -1,0 +1,24 @@
+
+[
+  {
+    "osm_id": "way/test-001",
+    "latitude": 52.2297,
+    "longitude": 21.0122,
+    "name": "Test Parking Centrum",
+    "type": "underground"
+  },
+  {
+    "osm_id": "way/test-002",
+    "latitude": 52.2315,
+    "longitude": 21.0050,
+    "name": "Test Parking Warszawa",
+    "type": "surface"
+  },
+  {
+    "osm_id": "way/test-003",
+    "latitude": 52.2400,
+    "longitude": 21.0200,
+    "name": "Test Parking P&R",
+    "type": "park_and_ride"
+  }
+]
